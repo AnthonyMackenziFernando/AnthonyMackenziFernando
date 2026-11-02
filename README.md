@@ -13,9 +13,9 @@ Cybersecurity graduate (Master of Cyber Security, RMIT, finishing Oct 2026) with
 ---
 
 ### 🎯 Looking For
+- IT Support / Service Desk roles 
 - Cybersecurity Analyst / SOC Analyst roles
 - Vulnerability management, risk and compliance roles
-- IT Support / Service Desk roles with a security pathway
 - Location: Melbourne, Australia (open to hybrid or remote)
 
 ---
