@@ -1,5 +1,5 @@
 <h1 align="center">Anthony Mackenzi</h1>
-<h3 align="center">🔐 Cybersecurity Analyst | Master of Cyber Security @ RMIT | Melbourne, Australia</h3>
+<h3 align="center">🔐 Cybersecurity Analyst | Master of Cyber Security @ RMIT | Darwin, Northern Territory</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/OPEN%20TO%20WORK-Cybersecurity%20%7C%20IT%20Support-2ea44f?style=for-the-badge" alt="Open to work" />
